@@ -13,6 +13,7 @@
 		D1377C392E8FDCAF00AB05CB /* Base in Resources */ = {isa = PBXBuildFile; fileRef = D1377C382E8FDCAF00AB05CB /* Base */; };
 		D1377C3B2E8FDCB000AB05CB /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D1377C3A2E8FDCB000AB05CB /* Assets.xcassets */; };
 		D1377C3E2E8FDCB000AB05CB /* Base in Resources */ = {isa = PBXBuildFile; fileRef = D1377C3D2E8FDCB000AB05CB /* Base */; };
+		D1377C462E8FDD3D00AB05CB /* CustomTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = D1377C452E8FDD3D00AB05CB /* CustomTableViewCell.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -24,6 +25,7 @@
 		D1377C3A2E8FDCB000AB05CB /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		D1377C3D2E8FDCB000AB05CB /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		D1377C3F2E8FDCB000AB05CB /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		D1377C452E8FDD3D00AB05CB /* CustomTableViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomTableViewCell.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -59,6 +61,7 @@
 				D1377C312E8FDCAF00AB05CB /* AppDelegate.swift */,
 				D1377C332E8FDCAF00AB05CB /* SceneDelegate.swift */,
 				D1377C352E8FDCAF00AB05CB /* ViewController.swift */,
+				D1377C452E8FDD3D00AB05CB /* CustomTableViewCell.swift */,
 				D1377C372E8FDCAF00AB05CB /* Main.storyboard */,
 				D1377C3A2E8FDCB000AB05CB /* Assets.xcassets */,
 				D1377C3C2E8FDCB000AB05CB /* LaunchScreen.storyboard */,
@@ -140,6 +143,7 @@
 			files = (
 				D1377C362E8FDCAF00AB05CB /* ViewController.swift in Sources */,
 				D1377C322E8FDCAF00AB05CB /* AppDelegate.swift in Sources */,
+				D1377C462E8FDD3D00AB05CB /* CustomTableViewCell.swift in Sources */,
 				D1377C342E8FDCAF00AB05CB /* SceneDelegate.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
